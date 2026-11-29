@@ -672,11 +672,10 @@ DOMAIN,ess.apple.com
 DOMAIN,identity.ess.apple.com
 DOMAIN,captive.apple.com
 
-# SteamOS & Steam 大流量下载（直连，避免走首尔 30M 代理）
+# SteamOS & Steam 游戏本体大流量下载（直连，避免走首尔 30M 代理；steamstatic.com 走 Fastly 海外节点改由 proxy_lite 代理）
 DOMAIN-SUFFIX,steamos.cloud
 DOMAIN-SUFFIX,steamcontent.com
 DOMAIN-SUFFIX,steamserver.net
-DOMAIN-SUFFIX,steamstatic.com
 DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
 DOMAIN-SUFFIX,dl.steam.clngaa.com
 DOMAIN-SUFFIX,dl.steam.ksyna.com
