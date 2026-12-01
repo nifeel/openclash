@@ -685,13 +685,7 @@ DOMAIN-SUFFIX,st.dl.pinyuncloud.com
 DOMAIN,media.steampowered.com
 
 # Steam 全量直连补充（商店 / 社区 / 登录 / 客户端更新 / 聊天 / Valve）
-DOMAIN-SUFFIX,steamgames.com
-DOMAIN-SUFFIX,steamstatic.com
 DOMAIN-SUFFIX,steamusercontent.com
 DOMAIN-SUFFIX,steam-chat.com
-DOMAIN-SUFFIX,steam-api.com
 DOMAIN-SUFFIX,steamdeck.com
-DOMAIN-SUFFIX,s.team
 DOMAIN-SUFFIX,valvesoftware.com
-DOMAIN,api.steampowered.com
-DOMAIN,login.steampowered.com
