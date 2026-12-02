@@ -689,3 +689,6 @@ DOMAIN-SUFFIX,steamusercontent.com
 DOMAIN-SUFFIX,steam-chat.com
 DOMAIN-SUFFIX,steamdeck.com
 DOMAIN-SUFFIX,valvesoftware.com
+
+IP-CIDR,23.141.12.131/32,no-resolve
+IP-CIDR,23.94.128.66/32,no-resolve
