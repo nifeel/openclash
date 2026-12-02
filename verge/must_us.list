@@ -11,6 +11,8 @@
 # ==========================================
 DOMAIN-SUFFIX,truthsocial.com
 DOMAIN-KEYWORD,truthsocial
+DOMAIN-SUFFIX,fast.com
+DOMAIN-SUFFIX,nflxvideo.net
 DOMAIN-KEYWORD,youtube
 DOMAIN-KEYWORD,polymarket
 DOMAIN-SUFFIX,youtube.com
