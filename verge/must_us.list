@@ -1,5 +1,5 @@
 # 走美国节点服务列表 (已融合原 must_jp.list + must_us.list)
-# 包含：YouTube、Google 全家桶、Polymarket、Truth Social、Twitch、韩国网络阻断站点等
+# 包含：Polymarket、Truth Social、Twitch、Netflix 视频流、韩国网络阻断站点等 (Google / YouTube / Antigravity 已移出改走首尔直出)
 # 后期如需增加走美国节点的服务，直接在本文件末尾添加即可，服务端与客户端会自动更新拉取。
 # 格式规范：
 #   DOMAIN-SUFFIX,example.com  (匹配域名及其子域名)
@@ -7,42 +7,18 @@
 #   DOMAIN,exact.domain.com    (精确域名匹配)
 
 # ==========================================
-# 1. 美区专属与特别指定服务 (Truth Social, YouTube, Polymarket)
+# 1. 美区专属与特别指定服务 (Truth Social, Netflix Media, Polymarket)
 # ==========================================
 DOMAIN-SUFFIX,truthsocial.com
 DOMAIN-KEYWORD,truthsocial
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,nflxvideo.net
-DOMAIN-KEYWORD,youtube
 DOMAIN-KEYWORD,polymarket
-DOMAIN-SUFFIX,youtube.com
-DOMAIN-SUFFIX,googlevideo.com
-DOMAIN-SUFFIX,ytimg.com
-DOMAIN-SUFFIX,youtu.be
-DOMAIN-SUFFIX,youtubei.googleapis.com
-DOMAIN-SUFFIX,yt3.ggpht.com
 DOMAIN-SUFFIX,polymarket.com
 DOMAIN-SUFFIX,polymarket.market
 
 # ==========================================
-# 2. Google 全家桶 (避免首尔出口被判为大中华区导致 .com.hk 跳转)
-# ==========================================
-DOMAIN-SUFFIX,google.com
-DOMAIN-SUFFIX,google.com.hk
-DOMAIN-SUFFIX,googleusercontent.com
-DOMAIN-SUFFIX,googleapis.com
-DOMAIN-SUFFIX,googleapis.cn
-DOMAIN-SUFFIX,gmail.com
-DOMAIN-SUFFIX,googlemail.com
-DOMAIN-SUFFIX,gstatic.com
-DOMAIN-SUFFIX,g.co
-DOMAIN-SUFFIX,ggpht.com
-DOMAIN-SUFFIX,blogger.com
-DOMAIN-SUFFIX,recaptcha.net
-DOMAIN-KEYWORD,google
-
-# ==========================================
-# 3. 韩国官方审查与警示重定向 (KCSC)
+# 2. 韩国官方审查与警示重定向 (KCSC)
 # ==========================================
 DOMAIN-SUFFIX,warning.or.kr
 DOMAIN-SUFFIX,kcsc.or.kr
