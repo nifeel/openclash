@@ -10,6 +10,8 @@ DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,sora.com
+# ChatGPT Voice / LiveKit WebRTC media & signaling
+DOMAIN-SUFFIX,livekit.cloud
 
 # Anthropic / Claude
 DOMAIN-KEYWORD,anthropic
