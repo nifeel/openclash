@@ -26,7 +26,7 @@ DOMAIN,registry-1.docker.io
 DOMAIN,auth.docker.io
 DOMAIN,production.cloudflare.docker.com
 
-# Apple Siri / 地图 / iCloud Private Relay / App Store
+# Apple Siri / 地图 / iCloud Private Relay
 DOMAIN,guzzoni.apple.com
 DOMAIN,smoot.apple.com
 DOMAIN-SUFFIX,ls.apple.com
@@ -41,7 +41,6 @@ DOMAIN,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
 DOMAIN,cp4.cloudflare.com
-DOMAIN,apps.mzstatic.com
 
 # 域名后缀匹配
 DOMAIN-SUFFIX,qichiyu.com
