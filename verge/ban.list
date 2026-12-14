@@ -231,6 +231,7 @@ DOMAIN-SUFFIX,albert.apple.com
 # Apple 联网定位：可能影响地图、天气等应用的自动定位。
 DOMAIN-SUFFIX,gs-loc.apple.com
 DOMAIN-SUFFIX,gs-loc-cn.apple.com
+DOMAIN-KEYWORD,gs-loc
 
 # 高德定位 SDK：同时覆盖 dualstack 等子域；可能影响使用该 SDK 的第三方 App 定位。
 DOMAIN-SUFFIX,apilocate.amap.com
