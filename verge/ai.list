@@ -4,11 +4,8 @@
 DOMAIN-KEYWORD,chatgpt
 DOMAIN-KEYWORD,openai
 DOMAIN-SUFFIX,chat.com
-DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
-DOMAIN-SUFFIX,openai.com
-DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,sora.com
 # ChatGPT Voice / LiveKit WebRTC media & signaling
 DOMAIN-SUFFIX,livekit.cloud
@@ -16,8 +13,6 @@ DOMAIN-SUFFIX,livekit.cloud
 # Anthropic / Claude
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,claude
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,claude.ai
 
 # Google AI / Gemini / Antigravity
 DOMAIN-KEYWORD,antigravity
@@ -26,31 +21,23 @@ DOMAIN-KEYWORD,gemini
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,aistudio.google.com
-DOMAIN-SUFFIX,antigravity-pa.googleapis.com
-DOMAIN-SUFFIX,antigravity.google
-DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,daily-cloudcode-pa.sandbox.googleapis.com
 DOMAIN-SUFFIX,deepmind.com
-DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,makersuite.google.com
 
 # Microsoft Copilot
 DOMAIN-KEYWORD,copilot
-DOMAIN-SUFFIX,copilot.microsoft.com
-DOMAIN-SUFFIX,copilotstudio.microsoft.com
 DOMAIN-SUFFIX,edgeservices.bing.com
 
 # Perplexity
 DOMAIN-KEYWORD,perplexity
 DOMAIN-SUFFIX,pplx.ai
-DOMAIN-SUFFIX,perplexity.ai
 
 # xAI / Grok
 DOMAIN-KEYWORD,grok
-DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,x.ai
 
 # Poe
@@ -58,7 +45,6 @@ DOMAIN-SUFFIX,poe.com
 
 # Mistral AI
 DOMAIN-KEYWORD,mistral
-DOMAIN-SUFFIX,mistral.ai
 
 # Cohere
 DOMAIN-SUFFIX,cohere.ai
@@ -84,8 +70,6 @@ DOMAIN-SUFFIX,runwayml.com
 # Meta Muse
 DOMAIN-KEYWORD,muse.ai
 DOMAIN-KEYWORD,museai
-DOMAIN-SUFFIX,muse.ai
-DOMAIN-SUFFIX,museai.com
 
 # Cursor / Windsurf / Codeium
 # 进程名仅桌面端（Clash Verge TUN）生效，路由器会忽略

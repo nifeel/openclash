@@ -9,13 +9,10 @@
 # ==========================================
 # 1. 美区专属与特别指定服务 (Truth Social, Netflix Media, Polymarket)
 # ==========================================
-DOMAIN-SUFFIX,truthsocial.com
 DOMAIN-KEYWORD,truthsocial
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,nflxvideo.net
 DOMAIN-KEYWORD,polymarket
-DOMAIN-SUFFIX,polymarket.com
-DOMAIN-SUFFIX,polymarket.market
 
 # ==========================================
 # 2. 韩国官方审查与警示重定向 (KCSC)
@@ -127,8 +124,9 @@ DOMAIN-SUFFIX,ls.apple.com
 DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
-DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
 DOMAIN-SUFFIX,mask.apple-dns.net
+DOMAIN-SUFFIX,mask-api.fe.apple-dns.net
+DOMAIN-SUFFIX,mask-t.apple-dns.net
 DOMAIN-SUFFIX,mask.icloud.com
 DOMAIN-SUFFIX,mask-h2.icloud.com
 DOMAIN-SUFFIX,mask-api.icloud.com

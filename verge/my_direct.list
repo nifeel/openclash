@@ -656,7 +656,6 @@ DOMAIN-SUFFIX,bytevdn.com
 DOMAIN-SUFFIX,ibytedtos.com
 
 # Direct large-file download CDNs (avoid saturating proxy node)
-DOMAIN,vscode.download.prss.microsoft.com
 DOMAIN-SUFFIX,download.prss.microsoft.com
 DOMAIN,download-cdn.jetbrains.com
 DOMAIN,download.jetbrains.com
@@ -668,7 +667,6 @@ DOMAIN,idmsa.apple.com
 DOMAIN,appleid.apple.com
 DOMAIN,auth.apple.com
 DOMAIN,setup.icloud.com
-DOMAIN,init.push.apple.com
 DOMAIN-SUFFIX,push.apple.com
 DOMAIN,ocsp2.apple.com
 DOMAIN,ess.apple.com
