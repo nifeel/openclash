@@ -29,7 +29,9 @@ DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,makersuite.google.com
 
 # Microsoft Copilot
-DOMAIN-KEYWORD,copilot
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,copilotstudio.microsoft.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
 DOMAIN-SUFFIX,edgeservices.bing.com
 
 # Perplexity
