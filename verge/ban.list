@@ -275,16 +275,3 @@ DOMAIN-SUFFIX,mon.snssdk.com
 DOMAIN-SUFFIX,log.snssdk.com
 DOMAIN-SUFFIX,mcs.snssdk.com
 DOMAIN-SUFFIX,toblog.ctobsnssdk.com
-
-# ==============================================================================
-# 6. WPS / 金山办公 (WPS Office / KDocs / Docer)
-# ==============================================================================
-DOMAIN-SUFFIX,wps.cn
-DOMAIN-SUFFIX,wps.com
-DOMAIN-SUFFIX,wpscdn.cn
-DOMAIN-SUFFIX,wpscdn.com
-DOMAIN-SUFFIX,kdocs.cn
-DOMAIN-SUFFIX,ksord.com
-DOMAIN-SUFFIX,qwps.cn
-DOMAIN-SUFFIX,docer.com
-DOMAIN-SUFFIX,kingsoft.com
