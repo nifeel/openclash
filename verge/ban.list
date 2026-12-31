@@ -275,3 +275,8 @@ DOMAIN-SUFFIX,mon.snssdk.com
 DOMAIN-SUFFIX,log.snssdk.com
 DOMAIN-SUFFIX,mcs.snssdk.com
 DOMAIN-SUFFIX,toblog.ctobsnssdk.com
+
+# ==============================================================================
+# 7. 游戏主机系统更新 (PlayStation 5)
+# ==============================================================================
+DOMAIN-SUFFIX,ps5.update.playstation.net
